@@ -1,0 +1,9 @@
+{
+  "name": "100-percent-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Strict 365-day self-improvement tracker (static site, no build step).",
+  "scripts": {
+    "dev": "npx serve . -l 5500"
+  }
+}
